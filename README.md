@@ -33,7 +33,5 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=byeonsunghyun&layout=compact&theme=radical)
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=byeonsunghyun&theme=onedark&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-
 </div>
 
